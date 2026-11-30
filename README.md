@@ -653,6 +653,8 @@ If VBS is running, you can get rid of it by uninstalling the **"Virtual Machine"
 
 [Wintoys](https://apps.microsoft.com/store/detail/wintoys/9P8LTPGCBZXD?hl=en-us&gl=us) is a tool that improves your Windows experience in your way and keep it fresh every day. Set up, debloat, optimize, repair, and tweak your operating system in a simple, time-saving, yet safe approach. Maintain it in a clean, healthy and productive state while having everything you need in one place.
 
+[Kapsül](https://github.com/suleymanibis/kapsul-desk) — Open-source (MIT) Windows 10/11 desktop organizer and utility available on the [Microsoft Store](https://apps.microsoft.com/detail/9NHKP673L85Z). Groups desktop icons into wallpaper-baked visual zones via Windows' native `IFolderView2` COM API (0 MB background RAM when closed) and includes a reversible folder organizer, startup manager, safe app uninstaller, and temporary cache cleaner.
+
 [Sysinternals Suite](https://docs.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite) is the entire set of Sysinternals Utilities rolled up into a single download. Also, checkout the [Sysinternals Utilities Index](https://docs.microsoft.com/en-us/sysinternals/downloads/).
 
 [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) is a tool that restores the taskbar, start menu, context menus, explorer, style and order back to the Windows 7 & 10 style.
