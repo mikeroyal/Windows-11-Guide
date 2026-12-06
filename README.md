@@ -1713,6 +1713,7 @@ Open the file in your browser and check the following parameters:
  Microsys Smarter Battery UI
 </p>
 
+[Lidless](https://github.com/Yang-YTY123/screen-off-keep-awake) — Really powers off the laptop panel while keeping the machine awake and jobs running; one key wakes it, no lock screen.
 
 # Getting Software
 
