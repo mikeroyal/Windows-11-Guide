@@ -4016,6 +4016,8 @@ Local virtual devices with high performances.
 
 [Audacity](https://www.audacityteam.org/) is an easy-to-use, multi-track audio editor and recorder for Windows, Mac OS X, GNU/Linux and other operating systems. Developed by a group of volunteers as open source and offered free of charge. Amazing support community.
 
+[AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor) — Windows desktop app that extracts 192 kbps MP3 audio from videos, with a configurable batch queue, failure isolation and retry, and an optional trim-before-extract editor.
+
 [Glimpse](https://glimpse-editor.github.io/) is a cross-platform raster graphics editor based on the GNU Image Manipulation Program available for Linux, MacOS, and Windows. A great tool for making YouTube video thumbnails.
 
 # 3D Graphics and Design
